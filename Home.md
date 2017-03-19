@@ -1,5 +1,3 @@
-# Note: This is not up to date.
-
 ### Welcome to the `draftlog` wiki!
 
 ### Install
@@ -27,10 +25,13 @@ Now, if we wanted to stop here, then it would run, but let's add some complexity
 ```python
 # This time we'll assign a variable to `d.add_text`, which returns an id for finding our object.
 # Also, with status as `False`, it means it won't timeout immediately
-id = d.add_text("*programming pun*", status=False)
+text = d.add_text("*programming pun*", status=True)
 # Then with the id, we can edit the text interval object:
-d.id_interval(id).update("text", "haha what a funny joke...").update("status", True).after(5)
+text.update("text", "haha what a funny joke...").update("status", False).after(3)
 
 d.start()
 ```
-Now, if this was done correctly, it should 
+Now, if this was done correctly, it should print out `*programming pun*` for 3 seconds and then overwrite it with `haha what a funny joke...`. Now, this seems like a lot of work for just rewriting a line, but there's a lot more you can do. 
+
+Let's cover what we actually did though. First, we `import`ed the module (no surprise there). Then we initialized the `Draft` object (also, no big whoop). Next, we assigned the variable `text` to the method `add_text`. You'll learn that `add_text` is pretty much just an alias for the method `Draft.add_interval` (which we'll get to soon). Then we used the `text` variable to update our object's text after 3 seconds.
+ 
