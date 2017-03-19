@@ -6,7 +6,7 @@ You can easily install it with `pip`:
 $ pip install draftlog
 ```
 
-### Docs and Examples
+### More In-Depth Examples
 There's not a whole lot to go over, so it'll all be covered here.
 
 First off, how to actually use it. So here's the simplest possible example of it actually doing something:
